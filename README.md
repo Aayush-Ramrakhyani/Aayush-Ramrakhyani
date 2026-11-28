@@ -13,7 +13,6 @@
 - ⛓️ Currently exploring **Solana / Web3** and **real-time data systems**
 - 💬 Ask me about **Flutter, Android, Python, or anything mobile**
 - 🌐 Portfolio: [aayush-ramrakhyani.vercel.app](https://aayush-ramrakhyani.vercel.app/)
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/aayush-ramrakhyani-496a65212/)
 
 ---
 
