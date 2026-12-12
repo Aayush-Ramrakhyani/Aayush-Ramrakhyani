@@ -12,7 +12,7 @@
 - 🐍 Automating things and building backends with **Python**
 - ⛓️ Currently exploring **Solana / Web3** and **real-time data systems**
 - 💬 Ask me about **Flutter, Android, Python, or anything mobile**
-- 🌐 Portfolio: [aayush-ramrakhyani.vercel.app](https://aayush-ramrakhyani.vercel.app/)
+- 🌐 Portfolio: [aayush-ramrakhyani](https://aayush-ramrakhyani.vercel.app/)
 
 ---
 
